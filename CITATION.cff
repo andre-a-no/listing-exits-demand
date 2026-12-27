@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Please cite this software when using the replication materials.
+type: software
+title: Replication materials for Identifying Demand and the Value of Waiting from Listing Exits
+authors:
+- family-names: Baideriakov
+  given-names: Alexei
+  affiliation: Lean Technologies Laboratory LLC, Kazan, Russian Federation
+- family-names: Novikov
+  given-names: Andrej
+  affiliation: Novikov Laboratories LLC, Kazan, Russian Federation
+- family-names: Stepanov
+  given-names: Alexander
+  affiliation: Lean Technologies Laboratory LLC, Kazan, Russian Federation
